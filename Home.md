@@ -1,2 +1,1 @@
-
-Release notes
+[[Release notes|Release-notes]]
