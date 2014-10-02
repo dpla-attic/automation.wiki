@@ -2,7 +2,7 @@ This project is evolving very rapidly at the moment.  There is not yet a release
 
 ## 2014-10-02
 
-The version of Elasticsearch has been changed to match what we have been using on other systems.  It has moved from 0.90.5 to 0.90.13.  The "elasticsearch" role's installation tasks delete any existing installation and re-create it.  As a result, you will need to re-create and re-deploy your search index after doing a `git pull` to 8166d68, which is dated Sept. 27th in the change history.  To re-create your search index:
+The version of Elasticsearch has been changed to match what we have been using on other systems.  It has moved from 0.90.5 to 0.90.13.  The "elasticsearch" role's installation tasks delete any existing installation and re-create it.  As a result, you will need to re-create and re-deploy your search index after doing a `git pull`.  To re-create your search index:
 ```
 $ ssh <you>@webapp1
 $ sudo su - dpla
