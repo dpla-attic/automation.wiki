@@ -1,5 +1,16 @@
 This project is evolving very rapidly at the moment.  There is not yet a release tag.  What follows is a list of changes that require upgrading effort.  For a comprehensive list of changes, please consult the revision history.
 
+## 2014-10-02
+
+The version of Elasticsearch has been changed to match what we have been using on other systems.  It has moved from 0.90.5 to 0.90.13.  The "elasticsearch" role's installation tasks delete any existing installation and re-create it.  As a result, you will need to re-create and re-deploy your search index after doing a `git pull` to 8166d68, which is dated Sept. 27th in the change history.  To re-create your search index:
+```
+$ ssh <you>@webapp1
+$ sudo su - dpla
+$ cd /srv/www/api
+$ rbenv shell 1.9.3-p547
+$ bundle exec rake v1:create_and_deploy_index
+```
+
 ## 2014-09-26
 
 * The exhibitions-assets repository (for the exhibitions Omeka site) has been opened up to the public, and we have changed the Git scheme for the repository URL, and the parameters in the Omeka deployment task.  This means that, if you were previously using a public SSH key to fetch it, you should `rm -rf /home/dpla/exhibitions-assets` in the `webapp1` VM to avoid errors about failed public key authentication before you run the Omeka deployment again.
