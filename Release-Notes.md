@@ -1,4 +1,20 @@
-This project is evolving very rapidly at the moment.  There is not yet a release tag.  What follows is a list of changes that require upgrading effort.  For a comprehensive list of changes, please consult the revision history.
+## Release 0.1.0 (2014-10-08)
+
+* Add staging environment files
+* Add full Wordpress installation (requires private repository access; disabled by default)
+* Fix database encodings in config files
+* Add script to reinstall vboxadd module
+* Handle stale pid files ([#7712](https://issues.dp.la/issues/7712))
+* Ensure availability of executables in API build ([#7707](https://issues.dp.la/issues/7707))
+* Ensure that `unicorn' is found after frontend provisioning ([#7707](https://issues.dp.la/issues/7707))
+* Various other bugfixes and improvements
+
+### Upgrading
+The easiest way to make sure you're up-to-date with the latest database encoding changes is to destroy your `webapp1` VM and re-create it.  Delete its SSH identity from your SSH known_hosts file.
+
+# Pre-release notes
+
+Following is a list of changes that require upgrade effort prior to the first tagged release, 0.1.0.  For a comprehensive list of changes, please consult the revision history.  If you were following the `develop` branch prior to version 0.1.0, use the notes below to find which changes you need to apply.
 
 ## 2014-10-02
 
