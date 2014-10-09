@@ -1,3 +1,7 @@
+## Release 0.1.1 (2014-10-08)
+
+* Fix bug in API deployment for new installations.
+
 ## Release 0.1.0 (2014-10-08)
 
 * Add staging environment files
