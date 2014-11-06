@@ -1,3 +1,17 @@
+## Release 0.3.0 (2014-11-06)
+
+* Fix munin-node access control
+* Add Munin charts for memcached
+* Add template/install task for is_ingestion_running.sh script
+* Add BigCouch/ES maintenance scripts on central (refs #7738)
+* Add rotation of API and frontend logs (fixes #7737)
+* Fix: add 'logrotate' tag to include statements
+* Improve robots.txt
+* Redirect "www" requests
+* Add notifications to Munin and Slack notifier script
+* Add site proxy cache clearing to API/frontend deployment
+* Use /public as frontend app root
+
 ## Release 0.2.0 (2014-10-30)
 
 * Add vagrant-vbguest prerequisite
