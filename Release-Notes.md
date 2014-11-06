@@ -3,8 +3,8 @@
 * Fix munin-node access control
 * Add Munin charts for memcached
 * Add template/install task for is_ingestion_running.sh script
-* Add BigCouch/ES maintenance scripts on central (refs #7738)
-* Add rotation of API and frontend logs (fixes #7737)
+* Add BigCouch/ES maintenance scripts on central (refs [#7738](https://issues.dp.la/issues/7738))
+* Add rotation of API and frontend logs (fixes [#7737](https://issues.dp.la/issues/7737))
 * Fix: add 'logrotate' tag to include statements
 * Improve robots.txt
 * Redirect "www" requests
