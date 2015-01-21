@@ -1,3 +1,29 @@
+## Release 1.0.0 (2015-01-21)
+
+* Rewrite sitemap URL on site proxies
+* Add rotation of various logfiles and improve logging
+* Add PHP-FPM tuning parameters
+* Improve Unicorn init scripts and restarts
+* Improve NGINX tuning
+* Fix Omeka deployment
+* Add relational database dumps
+* Improve upgrades and reboots
+* Improve frontend deployments
+* Improve CMS and PostgreSQL restarts
+* Require Ansible 1.8, primarily for connection draining support
+  - Requires upgrade to Ansible 1.8 for existing installations.
+* Improve specification of PostgreSQL database encoding
+  - Requires update of `all` variables file for existing installations.
+* Introduce S3 (cloud storage) for frontend
+  - Requires Amazon S3 account to run frontend app
+* Fix BigCouch installation to circumvent removal of original package repository files.
+* Various other fixes
+
+### Upgrading:
+* Upgrade Ansible to version 1.8
+* Set up an Amazon S3 account if you want to use the `frontend` application and update `group_vars/all` with the `aws_*` variables given in the `all.dist` file.
+* Update your `group_vars/all` file with a value for `dpla_locale`.  (See `all.dist`.)
+
 ## Release 0.3.0 (2014-11-06)
 
 * Fix munin-node access control
