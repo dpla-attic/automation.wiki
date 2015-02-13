@@ -1,3 +1,12 @@
+## Release 1.1.0 (2015-02-13)
+
+* Add Ingestion 2, our new ingestion system
+* Make PostgreSQL maintenance playbooks more flexible
+* Deploy 'master' branch of Exhibitions by default
+* Add Travis CI configuration
+* Fix: remove old Cloudant package list for BigCouch
+* Fix redundant reboot of PostgreSQL server
+
 ## Release 1.0.0 (2015-01-21)
 
 * Rewrite sitemap URL on site proxies
