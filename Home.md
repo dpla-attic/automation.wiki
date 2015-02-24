@@ -1,1 +1,1 @@
-[[Release notes|Release-notes]]
+[[Historical Pre Release Notes|Historical Pre Release Notes]]
